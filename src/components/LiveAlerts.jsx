@@ -77,7 +77,6 @@ const LiveAlerts = ({ currentTime, onAlertSelect, selectedAlert }) => {
           <FontAwesomeIcon icon="exclamation-triangle" className="w-5 h-5 text-red-500" />
           <h2 className="text-xl font-bold text-gray-800">Live SOS Alerts</h2>
         </div>
-        <p className="text-sm text-gray-600 font-medium">Emergency Response Dashboard</p>
       </div>
 
       {/* Status Cards - Active SOS, Resolved Today, In Rescue */}

@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import Sidebar from '../components/Sidebar';
 import Header from '../components/Header';
-import MapView from '../components/MapView';
+import FullScreenMap from '../components/FullScreenMap';
 
 const MapViewPage = ({ onLogout, onNavigation }) => {
   const [sidebarOpen, setSidebarOpen] = useState(false);
@@ -50,10 +50,9 @@ const MapViewPage = ({ onLogout, onNavigation }) => {
           
           <div className="grid grid-cols-1 gap-6">
             {/* Full-width Map View */}
-            <MapView 
+            <FullScreenMap 
               selectedAlert={selectedAlert} 
-              onClearSelection={handleClearSelection} 
-              fullWidth={true}
+              onClearSelection={handleClearSelection}
             />
           </div>
         </main>
